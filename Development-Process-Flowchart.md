@@ -1,7 +1,5 @@
 ## Development Process Flowchart
 
-`## Development Process Flowchart
-
 ```mermaid
 flowchart TD
     Start([Start]) --> PS[Project Start]
